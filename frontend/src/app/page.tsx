@@ -16,7 +16,8 @@ import { defaultPortfolioData } from '@/utils/defaults';
 export const revalidate = 0;
 
 async function getPortfolioData() {
-  const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5050';
+  const rawApiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5050';
+  const API_URL = rawApiUrl.endsWith('/') ? rawApiUrl.slice(0, -1) : rawApiUrl;
   
   try {
     const res = await fetch(`${API_URL}/api/portfolio`, {

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Admin Test User",
+    "email": "test_admin_1781715659753@portfolio.com",
+    "password": "9902a6444cfe6b64bf5ba1e87b295479125e31a684cae27d410e62fb6aaaf70d0b08b9161c6c238bc92be3e1ebabf00be0d9d38913c0e30d4924db59571fe48d",
+    "securityQuestion": "What is your favorite book?",
+    "securityAnswer": "ae748f0f7d256382aef561d66da69ef819ee1d348300e0cd10a70c43f017a437dffc34d32105f083f1ddf2f1c8677f4471e35abb0d3b220e63fb3d9823ea026a",
+    "createdAt": "2026-06-17T17:00:59.871Z"
+  }
+]

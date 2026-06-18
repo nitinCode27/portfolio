@@ -80,15 +80,9 @@ export default function Contact({ personal }: ContactProps) {
       setStatusMessage(data.message || 'Thank you! Your message has been received.');
       setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
     } catch (err: any) {
-      console.warn('Backend offline, running fallback client-side validation...');
-      // Fallback response for offline backend demo
-      setTimeout(() => {
-        setSubmitStatus('success');
-        setStatusMessage("Message sent successfully! (Note: Running in offline client demo mode. Thank you!)");
-        setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
-        setIsSubmitting(false);
-      }, 1200);
-      return;
+      console.error('Error sending contact form:', err);
+      setSubmitStatus('error');
+      setStatusMessage(err.message || 'Failed to connect to the backend mail server. Please ensure the backend server is running.');
     }
     setIsSubmitting(false);
   };

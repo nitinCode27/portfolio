@@ -60,7 +60,7 @@ export default function AdminPage() {
   const [newHobby, setNewHobby] = useState({ name: '', icon: 'Heart', color: 'text-rose-400 bg-rose-500/5 border-rose-500/10' });
   const [newAchievement, setNewAchievement] = useState({ text: '', icon: 'CheckCircle2' });
 
-  const rawApiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+  const rawApiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5050';
   const API_URL = rawApiUrl.endsWith('/') ? rawApiUrl.slice(0, -1) : rawApiUrl;
 
   useEffect(() => {
